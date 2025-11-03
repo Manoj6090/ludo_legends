@@ -1,0 +1,46 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+gen/
+
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+ios/
+# Web
+lib/generated_plugin_registrant.dart
+
+# Android
+android/app/src/main/assets/flutter_assets/
+android/app/src/main/java/io/flutter/plugins/
+android/app/src/main/kotlin/
+android/app/build.gradle
+android/app/build/
+android/app/google-services.json
+android/app/.cxx/
+android/app/src/main/jniLibs/
+android/build/
+android/gradle/
+android/gradlew
+android/gradlew.bat
+android/key.properties
+android/local.properties
+android/.gradle/
